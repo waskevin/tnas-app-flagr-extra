@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/openflagr/flagr:1.2.4
+    ports:
+      - "18000"
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
